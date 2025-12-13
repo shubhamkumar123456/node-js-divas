@@ -10,3 +10,12 @@
 
 // how to import and export in node js -->
 // a) module.exports used to export and require() is used to import in old node js syntax
+
+// Modules  --> modules are simply like library
+// a)core module --> modules that are predefined in your node js you do not need to install it from outside
+// example --> console.log(), fs, http
+// b) local module   --> these user defined modules or function or created by developer
+// c)Third party module--> that you need to install or download from outside( npm)
+
+
+// coremodule  --> 
