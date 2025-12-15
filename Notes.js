@@ -18,4 +18,14 @@
 // c)Third party module--> that you need to install or download from outside( npm)
 
 
+
+// CORS( cross-origin resouce sharing)-->the browser has a built in security rule call the same origin policy. this rule is very strict and basically says:
+
+// a) a website is not allowed to make request from a server that is a different origin(port, domain) unless that server explicitly gives permission
+
+
+// Middleware --> in node js middleware are the function that have the access of requesting to an object responding to an object . they can also modify the request and response
+
+// React website(A) frontend -->
+// website  --> server --> dummyjSON  (B)
 // coremodule  --> 
