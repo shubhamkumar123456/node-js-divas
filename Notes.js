@@ -26,6 +26,22 @@
 
 // Middleware --> in node js middleware are the function that have the access of requesting to an object responding to an object . they can also modify the request and response
 
+
+// MongoDb --> Mongodb is a open-source No-sql Database management system. it uses JSON like format to store the data unlike traditional database that uses Table and rows and column;
+
+// KeyComponent--> Databse , Collection , Document
+
+// let obj = {
+//     name:"one",
+//     age:34
+// }
+
+
+// MoviesFolder  --> ActionMovie  , RomaceMovie , SciFI Movie
+
+
+
+
 // React website(A) frontend -->
 // website  --> server --> dummyjSON  (B)
 // coremodule  --> 
