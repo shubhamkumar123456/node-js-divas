@@ -17,7 +17,7 @@
 
 
 //5) Update Data  -->
-                                                            //  find
+                                                    // first argument for find, second for update
     // a) update Single Data -->  db.collectionName.updateOne( {key : value} ,{$set:{key:value}})
     // b) update Multiple  --> db.collectionName.updateMany( {key : value} ,{$set:{key:value}})
 
