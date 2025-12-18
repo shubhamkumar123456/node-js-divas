@@ -40,6 +40,7 @@
 // MoviesFolder  --> ActionMovie  , RomaceMovie , SciFI Movie
 
 
+// send data using api -->  body , prams , query
 
 
 // React website(A) frontend -->
